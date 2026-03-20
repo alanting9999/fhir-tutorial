@@ -1,0 +1,36 @@
+baseURL = 'https://alanting9999.github.io/fhir-tutorial/'
+languageCode = 'zh-TW'
+title = 'FHIR 完整自學講義'
+
+[module]
+  [[module.imports]]
+    path = "github.com/McShelby/hugo-theme-relearn"
+
+[params]
+  themeVariant = ['auto', 'relearn-light', 'relearn-dark']
+  disableLandingPageButton = true
+  disableRootBreadcrumb = true
+  titleSeparator = ' | '
+  collapsibleMenu = true
+  alwaysopen = true
+  showVisitedLinks = false
+  disableTagHiddenPages = true
+  highlightWrap = true
+
+  [params.search]
+    disable = false
+
+[outputs]
+  home = ['html', 'rss']
+
+[markup]
+  [markup.highlight]
+    style = 'monokai'
+    lineNos = false
+    guessSyntax = true
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
